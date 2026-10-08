@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoTotal | Ranking Geral</title>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/ranking-geral.css">
+</head>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">AutoTotal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="helloworld.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            RANKINGS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="combustao.html">Combustão</a></li>
+            <li><a class="dropdown-item" href="hibridos.html">Híbridos</a></li>
+             <li><a class="dropdown-item" href="eletricos.html">Elétricos</a></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="ranking-geral.html">Ranking Geral</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Links</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<body>
+    <header>
+        <h1>Ranking Geral</h1>
+        <p>Os 50 veículos mais vendidos no Brasil no acumulado de janeiro a julho de 2026.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Top 50 do Brasil</h2>
+            <p>O ranking reúne automóveis e comerciais leves. A Fiat Strada lidera o período, com 97.941 emplacamentos.</p>
+
+            <div id="carrosselTop5" class="carousel slide carrossel-ranking" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1º Fiat Strada"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="1" aria-label="2º Volkswagen Polo"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="2" aria-label="3º Volkswagen T-Cross"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="3" aria-label="4º Fiat Argo"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="4" aria-label="5º Chevrolet Onix"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fiat_Strada_2020_Volcano_in_Montevideo_%28front%29.jpg/1280px-Fiat_Strada_2020_Volcano_in_Montevideo_%28front%29.jpg" class="d-block w-100" alt="Fiat Strada">
+                        <div class="carousel-caption">
+                            <span class="posicao">1º</span>
+                            <h3>Fiat Strada</h3>
+                            <p>97.941 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg/1280px-VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg" class="d-block w-100" alt="Volkswagen Polo">
+                        <div class="carousel-caption">
+                            <span class="posicao">2º</span>
+                            <h3>Volkswagen Polo</h3>
+                            <p>64.431 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg/1280px-VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg" class="d-block w-100" alt="Volkswagen T-Cross">
+                        <div class="carousel-caption">
+                            <span class="posicao">3º</span>
+                            <h3>Volkswagen T-Cross</h3>
+                            <p>55.118 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Fiat_Argo_2017b_%28cropped%29.jpg/1280px-Fiat_Argo_2017b_%28cropped%29.jpg" class="d-block w-100" alt="Fiat Argo">
+                        <div class="carousel-caption">
+                            <span class="posicao">4º</span>
+                            <h3>Fiat Argo</h3>
+                            <p>54.641 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2022_Chevrolet_Onix_RS_1.0_Turbo.jpg/1280px-2022_Chevrolet_Onix_RS_1.0_Turbo.jpg" class="d-block w-100" alt="Chevrolet Onix">
+                        <div class="carousel-caption">
+                            <span class="posicao">5º</span>
+                            <h3>Chevrolet Onix</h3>
+                            <p>54.421 unidades</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselTop5" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselTop5" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+            <p class="credito-fotos">Fotos: Wikimedia Commons.</p>
+            <table>
+                <caption>Emplacamentos acumulados — janeiro a julho de 2026</caption>
+                <thead><tr><th>Posição</th><th>Modelo</th><th>Unidades</th></tr></thead>
+                <tbody>
+                    <tr><td>1º</td><td>Fiat Strada</td><td>97.941</td></tr><tr><td>2º</td><td>Volkswagen Polo</td><td>64.431</td></tr><tr><td>3º</td><td>Volkswagen T-Cross</td><td>55.118</td></tr><tr><td>4º</td><td>Fiat Argo</td><td>54.641</td></tr><tr><td>5º</td><td>Chevrolet Onix</td><td>54.421</td></tr>
+                    <tr><td>6º</td><td>Volkswagen Tera</td><td>51.585</td></tr><tr><td>7º</td><td>BYD Dolphin Mini</td><td>42.930</td></tr><tr><td>8º</td><td>Hyundai HB20</td><td>41.966</td></tr><tr><td>9º</td><td>Hyundai Creta</td><td>41.805</td></tr><tr><td>10º</td><td>Fiat Mobi</td><td>38.685</td></tr>
+                    <tr><td>11º</td><td>BYD Song</td><td>38.352</td></tr><tr><td>12º</td><td>Renault Kwid</td><td>34.946</td></tr><tr><td>13º</td><td>Chevrolet Tracker</td><td>34.805</td></tr><tr><td>14º</td><td>Volkswagen Nivus</td><td>32.235</td></tr><tr><td>15º</td><td>Jeep Compass</td><td>31.886</td></tr>
+                    <tr><td>16º</td><td>Fiat Toro</td><td>31.696</td></tr><tr><td>17º</td><td>Fiat Pulse</td><td>30.154</td></tr><tr><td>18º</td><td>Fiat Fastback</td><td>29.750</td></tr><tr><td>19º</td><td>Volkswagen Saveiro</td><td>28.588</td></tr><tr><td>20º</td><td>Toyota Hilux</td><td>26.732</td></tr>
+                    <tr><td>21º</td><td>Honda HR-V</td><td>26.366</td></tr><tr><td>22º</td><td>GWM Haval H6</td><td>25.809</td></tr><tr><td>23º</td><td>BYD Dolphin</td><td>24.533</td></tr><tr><td>24º</td><td>Jeep Renegade</td><td>23.989</td></tr><tr><td>25º</td><td>Chevrolet Onix Plus</td><td>23.921</td></tr>
+                    <tr><td>26º</td><td>Toyota Corolla Cross</td><td>22.299</td></tr><tr><td>27º</td><td>Hyundai HB20S</td><td>22.214</td></tr><tr><td>28º</td><td>Honda WR-V</td><td>20.706</td></tr><tr><td>29º</td><td>Geely EX2</td><td>20.678</td></tr><tr><td>30º</td><td>Toyota Yaris Cross</td><td>20.669</td></tr>
+                    <tr><td>31º</td><td>Ford Ranger</td><td>20.370</td></tr><tr><td>32º</td><td>Nissan Kicks</td><td>19.797</td></tr><tr><td>33º</td><td>Caoa Chery Tiggo 5X</td><td>19.634</td></tr><tr><td>34º</td><td>Volkswagen Virtus</td><td>19.370</td></tr><tr><td>35º</td><td>Nissan Kait</td><td>18.098</td></tr>
+                    <tr><td>36º</td><td>Chevrolet S10</td><td>17.570</td></tr><tr><td>37º</td><td>Caoa Chery Tiggo 7</td><td>16.640</td></tr><tr><td>38º</td><td>Fiat Fiorino</td><td>15.087</td></tr><tr><td>39º</td><td>Toyota Corolla</td><td>14.686</td></tr><tr><td>40º</td><td>Fiat Cronos</td><td>14.588</td></tr>
+                    <tr><td>41º</td><td>RAM Rampage</td><td>14.349</td></tr><tr><td>42º</td><td>Omoda 5</td><td>11.738</td></tr><tr><td>43º</td><td>Chevrolet Spin</td><td>11.678</td></tr><tr><td>44º</td><td>Chevrolet Montana</td><td>10.214</td></tr><tr><td>45º</td><td>BYD King</td><td>9.801</td></tr>
+                    <tr><td>46º</td><td>Jeep Commander</td><td>9.499</td></tr><tr><td>47º</td><td>Omoda Jaecoo 7</td><td>9.483</td></tr><tr><td>48º</td><td>Honda City</td><td>8.902</td></tr><tr><td>49º</td><td>Volkswagen Taos</td><td>8.885</td></tr><tr><td>50º</td><td>Renault Kardian</td><td>8.642</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer><p>Fonte: <a href="https://carrolens.com.br/rankings/2026" target="_blank">ranking Fenabrave — acumulado de 2026</a>.</p><p><a href="helloworld.html">Voltar ao início</a></p></footer>
+</body>
+</html>

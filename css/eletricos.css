@@ -1,0 +1,353 @@
+/* AutoTotal — visual inspirado no portal Motor1 */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@700;800&display=swap");
+
+:root {
+  --vermelho: #e4002b;
+  --vermelho-escuro: #b80022;
+  --preto: #111111;
+  --cinza-escuro: #2b2b2b;
+  --cinza: #6b6b6b;
+  --cinza-claro: #ececec;
+  --branco: #ffffff;
+  --largura: 1100px;
+}
+
+body {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--cinza-escuro);
+  background-color: var(--branco);
+  margin: 0;
+}
+
+/* Conteúdo centralizado; a navbar ocupa a largura toda */
+header > :not(nav),
+main,
+footer > * {
+  max-width: var(--largura);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* ---------- Navbar (Bootstrap) ---------- */
+.navbar.bg-body-tertiary {
+  background-color: var(--preto) !important;
+  border-bottom: 4px solid var(--vermelho);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  --bs-navbar-color: #dddddd;
+  --bs-navbar-hover-color: var(--branco);
+  --bs-navbar-active-color: var(--branco);
+  --bs-navbar-brand-color: var(--branco);
+  --bs-navbar-brand-hover-color: var(--branco);
+  --bs-navbar-disabled-color: #777777;
+  --bs-navbar-toggler-border-color: #555555;
+}
+
+.navbar-brand {
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 22px;
+  margin-right: 8px;
+  background-color: var(--vermelho);
+  transform: skewX(-15deg);
+  vertical-align: -3px;
+}
+
+.navbar .nav-link {
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  border-bottom-color: var(--vermelho);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar .dropdown-menu {
+  --bs-dropdown-bg: var(--preto);
+  --bs-dropdown-link-color: #dddddd;
+  --bs-dropdown-link-hover-color: var(--branco);
+  --bs-dropdown-link-hover-bg: var(--vermelho);
+  --bs-dropdown-link-active-bg: var(--vermelho);
+  --bs-dropdown-divider-bg: #444444;
+  border: none;
+  border-top: 3px solid var(--vermelho);
+  border-radius: 0;
+}
+
+.navbar .form-control {
+  border-radius: 0;
+  border: none;
+}
+
+.navbar .btn-outline-success {
+  --bs-btn-color: var(--branco);
+  --bs-btn-bg: var(--vermelho);
+  --bs-btn-border-color: var(--vermelho);
+  --bs-btn-hover-color: var(--branco);
+  --bs-btn-hover-bg: var(--vermelho-escuro);
+  --bs-btn-hover-border-color: var(--vermelho-escuro);
+  --bs-btn-active-bg: var(--vermelho-escuro);
+  --bs-btn-active-border-color: var(--vermelho-escuro);
+  border-radius: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* ---------- Cabeçalho da página ---------- */
+header {
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--cinza-claro);
+}
+
+h1,
+h2 {
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 800;
+  color: var(--preto);
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  text-transform: uppercase;
+  margin-top: 32px;
+  padding-left: 16px;
+  border-left: 8px solid var(--vermelho);
+}
+
+header p {
+  font-size: 1.15rem;
+  color: var(--cinza);
+}
+
+/* ---------- Seções ---------- */
+section,
+article {
+  margin-bottom: 48px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+  border-bottom: 4px solid var(--vermelho);
+}
+
+a {
+  color: var(--vermelho);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--vermelho-escuro);
+  text-decoration: underline;
+}
+
+/* ---------- Imagens ---------- */
+figure {
+  margin: 24px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: var(--cinza);
+  margin-top: 8px;
+  padding-left: 10px;
+  border-left: 3px solid var(--vermelho);
+}
+
+/* ---------- Tabelas ---------- */
+main table {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: var(--branco);
+}
+
+main table caption {
+  caption-side: top;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--preto);
+  padding: 8px 0;
+}
+
+main table th,
+main table td {
+  padding: 10px 14px;
+  border: none;
+  border-bottom: 1px solid var(--cinza-claro);
+}
+
+main table th {
+  background-color: var(--preto);
+  color: var(--branco);
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 3px solid var(--vermelho);
+}
+
+main table tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+main table tbody tr:hover {
+  background-color: #ffe9ed;
+}
+
+main table td:first-child {
+  font-weight: 700;
+  color: var(--vermelho);
+}
+
+/* ---------- Listas ---------- */
+main ul {
+  padding-left: 20px;
+}
+
+main li {
+  margin-bottom: 8px;
+}
+
+main li::marker {
+  color: var(--vermelho);
+}
+
+dt {
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--preto);
+}
+
+dd {
+  margin: 0 0 12px 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--cinza-claro);
+}
+
+/* ---------- Formulários ---------- */
+main form {
+  background-color: #f7f7f7;
+  border-top: 4px solid var(--vermelho);
+  padding: 20px;
+  max-width: 480px;
+}
+
+main label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--preto);
+}
+
+main input[type="text"],
+main input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+main input:focus {
+  outline: 2px solid var(--vermelho);
+  border-color: var(--vermelho);
+}
+
+main button[type="submit"] {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 0;
+  background-color: var(--vermelho);
+  color: var(--branco);
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+main button[type="submit"]:hover {
+  background-color: var(--vermelho-escuro);
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  background-color: var(--preto);
+  color: #bbbbbb;
+  font-size: 0.9rem;
+  padding: 32px 0;
+  margin-top: 48px;
+  border-top: 4px solid var(--vermelho);
+}
+
+footer p {
+  margin-bottom: 8px;
+}
+
+footer a {
+  color: var(--branco);
+}
+
+footer a:hover {
+  color: var(--vermelho);
+}
+
+/* ---------- Estilos que estavam no <style> do HTML ---------- */
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 4%;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #ddd;}
+
+th {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  text-align: left;
+  background-color: #04AA6D;
+  color: white;
+}
