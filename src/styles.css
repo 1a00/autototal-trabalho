@@ -1,0 +1,73 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@700;800&display=swap");
+
+:root {
+  --vermelho: #e4002b;
+  --vermelho-escuro: #b80022;
+  --preto: #111111;
+  --cinza-escuro: #2b2b2b;
+  --cinza: #6b6b6b;
+  --cinza-claro: #ececec;
+  --branco: #ffffff;
+  --largura: 1100px;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--cinza-escuro);
+  background-color: var(--branco);
+}
+
+/* ---------- Classes criadas pelo JS (helloworld.ts) ----------
+   Ficam no CSS global porque o Angular isola o CSS do componente
+   e elementos criados com document.createElement não recebem esse estilo. */
+
+.lista-cadastros li {
+  padding: 4px 0;
+}
+
+.msg-sucesso {
+  color: green;
+  font-weight: 700;
+}
+
+.msg-erro {
+  color: red;
+  font-weight: 700;
+}
+
+/* ---------- Classes criadas pelo JS (links.ts) ----------
+   Mesmo motivo: os cartões são criados com document.createElement. */
+
+/* Cartão de cada fonte (classe adicionada pelo JavaScript) */
+.card-referencia {
+  border: 1px solid var(--cinza-claro);
+  border-left: 4px solid var(--vermelho);
+  padding: 14px 16px;
+  background-color: var(--branco);
+}
+
+.card-referencia h3 {
+  font-size: 1rem;
+  margin: 0 0 6px;
+}
+
+.card-referencia h3 a {
+  color: var(--preto);
+  text-decoration: none;
+}
+
+.card-referencia h3 a:hover {
+  color: var(--vermelho);
+  text-decoration: underline;
+}
+
+.card-referencia p {
+  margin: 0;
+  font-size: 0.9rem;
+}

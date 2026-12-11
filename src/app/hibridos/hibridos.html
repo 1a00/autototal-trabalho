@@ -1,0 +1,102 @@
+    <header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">AutoTotal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">INICIO</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            RANKINGS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/combustao">Combustão</a></li>
+            <li><a class="dropdown-item" routerLink="/hibridos">Híbridos</a></li>
+            <li><a class="dropdown-item" routerLink="/eletricos">Elétricos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/ranking-geral">Ranking Geral</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/links" routerLinkActive="active" ariaCurrentWhenActive="page">Links</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        <h1>Carros híbridos</h1>
+        <p>Uma alternativa que combina motor elétrico e motor a combustão. Dados do ano de 2026, com período acumulado
+            de janeiro a outubro.</p>
+    </header>
+    <main>
+
+        <article>
+            <h2>20 híbridos mais vendidos</h2>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Haval_H6_III_IMG001_%28cropped%29.jpg"
+                    alt="GWM Haval H6, primeiro colocado entre os híbridos" width="600">
+                <figcaption>1º colocado: GWM Haval H6.</figcaption>
+            </figure>
+            <p>O mercado de eletrificados — que inclui híbridos e elétricos — acumulou 436.809 emplacamentos de janeiro
+                a outubro de 2026. A tabela apresenta o ranking mensal mais recente, de outubro.</p>
+            <table>
+                <caption>Emplacamentos de híbridos no Brasil — outubro e acumulado de janeiro a outubro de 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Posição</th>
+                        <th>Modelo</th>
+                        <th>Vendas em outubro</th>
+                        <th>Acumulado no ano</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1º</td><td>GWM Haval H6</td><td>5.995</td><td>44.670</td></tr><tr><td>2º</td><td>BYD Song Pro</td><td>2.831</td><td>33.011</td></tr><tr><td>3º</td><td>Omoda 5</td><td>2.718</td><td>21.411</td></tr><tr><td>4º</td><td>Toyota Yaris Cross</td><td>2.413</td><td>n/d</td></tr><tr><td>5º</td><td>BYD Song Plus</td><td>2.317</td><td>23.092</td></tr>
+                    <tr><td>6º</td><td>BYD Atto 2</td><td>2.274</td><td>n/d</td></tr><tr><td>7º</td><td>Omoda Jaecoo 7</td><td>2.208</td><td>16.583</td></tr><tr><td>8º</td><td>BYD King</td><td>2.205</td><td>15.100</td></tr><tr><td>9º</td><td>Geely EX5 EM-i</td><td>1.238</td><td>n/d</td></tr><tr><td>10º</td><td>Toyota Corolla Cross</td><td>1.088</td><td>n/d</td></tr>
+                    <tr><td>11º</td><td>GWM Haval H7</td><td>962</td><td>n/d</td></tr><tr><td>12º</td><td>Leapmotor C10</td><td>937</td><td>n/d</td></tr><tr><td>13º</td><td>Omoda Jaecoo 5</td><td>748</td><td>n/d</td></tr><tr><td>14º</td><td>Jetour T2</td><td>700</td><td>n/d</td></tr><tr><td>15º</td><td>Denza B5</td><td>577</td><td>n/d</td></tr>
+                    <tr><td>16º</td><td>GAC GS4</td><td>481</td><td>n/d</td></tr><tr><td>17º</td><td>Toyota RAV4</td><td>412</td><td>n/d</td></tr><tr><td>18º</td><td>GWM Tank 300</td><td>313</td><td>n/d</td></tr><tr><td>19º</td><td>Jetour T1</td><td>228</td><td>n/d</td></tr><tr><td>20º</td><td>Volvo XC60</td><td>195</td><td>n/d</td></tr>
+                </tbody>
+            </table>
+            <p><small>n/d: o acumulado por modelo e por tipo de motorização não foi divulgado na fonte consultada. Toyota Yaris Cross e Corolla Cross também têm versões não híbridas, então o acumulado geral deles não entra nesta tabela.</small></p>
+        </article>
+        <section>
+            <h2>Tipos de híbridos</h2>
+            <table>
+                <caption>Tipos de híbridos</caption>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Como funciona</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Híbrido convencional</td>
+                        <td>A bateria é recarregada pelo próprio carro.</td>
+                    </tr>
+                    <tr>
+                        <td>Híbrido plug-in</td>
+                        <td>A bateria também pode ser carregada na tomada.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Receba novidades</h2>
+            <form><label for="email">Seu e-mail:</label><input id="email" name="email" type="email"
+                    placeholder="nome@exemplo.com"><button type="submit">Cadastrar</button></form>
+        </section>
+    </main>
+    <footer>
+        <p>Fonte: <a href="https://mundodoautomovelparapcd.com.br/carros-hibridos-mais-vendidos-em-outubro-de-2026/"
+                target="_blank">ranking de híbridos — outubro de 2026</a> e <a href="https://carrolens.com.br/rankings/2026" target="_blank">acumulado Fenabrave</a>.</p>
+        <p><a routerLink="/combustao">Página anterior</a> | <a routerLink="/eletricos">Próxima página: elétricos</a></p>
+    </footer>

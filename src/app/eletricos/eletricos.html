@@ -1,0 +1,65 @@
+    <header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">AutoTotal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">INICIO</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            RANKINGS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/combustao">Combustão</a></li>
+            <li><a class="dropdown-item" routerLink="/hibridos">Híbridos</a></li>
+            <li><a class="dropdown-item" routerLink="/eletricos">Elétricos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/ranking-geral">Ranking Geral</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/links" routerLinkActive="active" ariaCurrentWhenActive="page">Links</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        <h1>Carros elétricos</h1>
+        <p>Veículos movidos por energia elétrica armazenada em baterias. Dados do ano de 2026, com período acumulado de janeiro a outubro.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>20 elétricos mais vendidos</h2>
+            <p>Em outubro de 2026, o Brasil emplacou 21.505 carros 100% elétricos. A tabela mostra o ranking desse mês, o mais recente do período de janeiro a outubro.</p>
+            <figure>
+                <img src="https://production.autoforce.com/uploads/picture/image/268344533/comprar-dolphin-mini-2026_1da2d74d55.webp" alt="BYD Dolphin Mini, primeiro colocado entre os carros elétricos" width="600">
+                <figcaption>1º colocado: BYD Dolphin Mini.</figcaption>
+            </figure>
+            <table>
+                <caption>Emplacamentos de elétricos no Brasil — outubro e acumulado de janeiro a outubro de 2026</caption>
+                <thead><tr><th>Posição</th><th>Modelo</th><th>Vendas em outubro</th><th>Acumulado no ano</th></tr></thead>
+                <tbody>
+                    <tr><td>1º</td><td>BYD Dolphin Mini</td><td>8.432</td><td>69.031</td></tr><tr><td>2º</td><td>BYD Dolphin</td><td>5.273</td><td>40.670</td></tr><tr><td>3º</td><td>GWM Ora 05</td><td>1.598</td><td>n/d</td></tr><tr><td>4º</td><td>Geely EX2</td><td>1.483</td><td>30.677</td></tr><tr><td>5º</td><td>Chevrolet Spark</td><td>882</td><td>n/d</td></tr>
+                    <tr><td>6º</td><td>GAC Aion UT</td><td>641</td><td>n/d</td></tr><tr><td>7º</td><td>Geely EX5</td><td>418</td><td>n/d</td></tr><tr><td>8º</td><td>Leapmotor B10</td><td>379</td><td>n/d</td></tr><tr><td>9º</td><td>BYD Yuan</td><td>376</td><td>n/d</td></tr><tr><td>10º</td><td>Leapmotor C10</td><td>196</td><td>n/d</td></tr>
+                    <tr><td>11º</td><td>MG4</td><td>155</td><td>n/d</td></tr><tr><td>12º</td><td>GAC Aion V</td><td>152</td><td>n/d</td></tr><tr><td>13º</td><td>BYD Sealion 7</td><td>149</td><td>n/d</td></tr><tr><td>14º</td><td>MG4 Urban</td><td>139</td><td>n/d</td></tr><tr><td>15º</td><td>Chevrolet Captiva</td><td>137</td><td>n/d</td></tr>
+                    <tr><td>16º</td><td>MG S5</td><td>136</td><td>n/d</td></tr><tr><td>17º</td><td>GAC Aion Y</td><td>127</td><td>n/d</td></tr><tr><td>18º</td><td>Volvo EX30</td><td>114</td><td>n/d</td></tr><tr><td>19º</td><td>Volvo EX40</td><td>80</td><td>n/d</td></tr><tr><td>20º</td><td>Omoda E5</td><td>62</td><td>n/d</td></tr>
+                </tbody>
+            </table>
+            <p><small>n/d: o acumulado por modelo não foi divulgado na fonte consultada.</small></p>
+        </section>
+        <section>
+            <h2>Por que escolher um elétrico?</h2>
+            <ul><li>Não emite gases pelo escapamento durante o uso.</li><li>Pode ser carregado em casa ou em estações públicas.</li><li>Tem funcionamento silencioso.</li></ul>
+        </section>
+    </main>
+    <footer><p>Fonte: <a href="https://mundodoautomovelparapcd.com.br/carros-eletricos-mais-vendidos-em-outubro-de-2026/" target="_blank">ranking de elétricos — outubro de 2026</a> e <a href="https://carrolens.com.br/rankings/2026" target="_blank">acumulado Fenabrave</a>.</p><p><a routerLink="/hibridos">Página anterior</a> | <a routerLink="/">Voltar ao início</a></p></footer>

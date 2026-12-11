@@ -1,0 +1,125 @@
+    <header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">AutoTotal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">INICIO</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            RANKINGS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/combustao">Combustão</a></li>
+            <li><a class="dropdown-item" routerLink="/hibridos">Híbridos</a></li>
+            <li><a class="dropdown-item" routerLink="/eletricos">Elétricos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/ranking-geral">Ranking Geral</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/links" routerLinkActive="active" ariaCurrentWhenActive="page">Links</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        <h1>Ranking Geral</h1>
+        <p>Os 50 veículos mais vendidos no Brasil no acumulado de janeiro a outubro de 2026.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Top 50 do Brasil</h2>
+            <p>O ranking reúne automóveis e comerciais leves. A Fiat Strada lidera o período, com 142.291 emplacamentos.</p>
+
+            <div id="carrosselTop5" class="carousel slide carrossel-ranking" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1º Fiat Strada"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="1" aria-label="2º Volkswagen Polo"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="2" aria-label="3º Fiat Argo"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="3" aria-label="4º Volkswagen T-Cross"></button>
+                    <button type="button" data-bs-target="#carrosselTop5" data-bs-slide-to="4" aria-label="5º Volkswagen Tera"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fiat_Strada_2020_Volcano_in_Montevideo_%28front%29.jpg/1280px-Fiat_Strada_2020_Volcano_in_Montevideo_%28front%29.jpg" class="d-block w-100" alt="Fiat Strada">
+                        <div class="carousel-caption">
+                            <span class="posicao">1º</span>
+                            <h3>Fiat Strada</h3>
+                            <p>142.291 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg/1280px-VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg" class="d-block w-100" alt="Volkswagen Polo">
+                        <div class="carousel-caption">
+                            <span class="posicao">2º</span>
+                            <h3>Volkswagen Polo</h3>
+                            <p>94.123 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Fiat_Argo_2017b_%28cropped%29.jpg/1280px-Fiat_Argo_2017b_%28cropped%29.jpg" class="d-block w-100" alt="Fiat Argo">
+                        <div class="carousel-caption">
+                            <span class="posicao">3º</span>
+                            <h3>Fiat Argo</h3>
+                            <p>80.401 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg/1280px-VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg" class="d-block w-100" alt="Volkswagen T-Cross">
+                        <div class="carousel-caption">
+                            <span class="posicao">4º</span>
+                            <h3>Volkswagen T-Cross</h3>
+                            <p>78.835 unidades</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Volkswagen_Tera_170_TSi_Comfort_2026_Front.jpg" class="d-block w-100" alt="Volkswagen Tera">
+                        <div class="carousel-caption">
+                            <span class="posicao">5º</span>
+                            <h3>Volkswagen Tera</h3>
+                            <p>78.134 unidades</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselTop5" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselTop5" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+            <p class="credito-fotos">Fotos: Wikimedia Commons.</p>
+            <table>
+                <caption>Emplacamentos acumulados — janeiro a outubro de 2026</caption>
+                <thead><tr><th>Posição</th><th>Modelo</th><th>Unidades</th></tr></thead>
+                <tbody>
+                    <tr><td>1º</td><td>Fiat Strada</td><td>142.291</td></tr><tr><td>2º</td><td>Volkswagen Polo</td><td>94.123</td></tr><tr><td>3º</td><td>Fiat Argo</td><td>80.401</td></tr><tr><td>4º</td><td>Volkswagen T-Cross</td><td>78.835</td></tr><tr><td>5º</td><td>Volkswagen Tera</td><td>78.134</td></tr>
+                    <tr><td>6º</td><td>Chevrolet Onix</td><td>76.204</td></tr><tr><td>7º</td><td>BYD Dolphin Mini</td><td>69.031</td></tr><tr><td>8º</td><td>Hyundai HB20</td><td>62.626</td></tr><tr><td>9º</td><td>Hyundai Creta</td><td>60.027</td></tr><tr><td>10º</td><td>Fiat Mobi</td><td>54.593</td></tr>
+                    <tr><td>11º</td><td>Renault Kwid</td><td>51.859</td></tr><tr><td>12º</td><td>Chevrolet Tracker</td><td>49.248</td></tr><tr><td>13º</td><td>Fiat Toro</td><td>48.137</td></tr><tr><td>14º</td><td>Fiat Pulse</td><td>47.146</td></tr><tr><td>15º</td><td>Fiat Fastback</td><td>44.963</td></tr>
+                    <tr><td>16º</td><td>GWM Haval H6</td><td>44.670</td></tr><tr><td>17º</td><td>Jeep Compass</td><td>43.948</td></tr><tr><td>18º</td><td>Volkswagen Saveiro</td><td>43.560</td></tr><tr><td>19º</td><td>Volkswagen Nivus</td><td>41.504</td></tr><tr><td>20º</td><td>BYD Dolphin</td><td>40.670</td></tr>
+                    <tr><td>21º</td><td>Chevrolet Onix Plus</td><td>39.985</td></tr><tr><td>22º</td><td>Honda HR-V</td><td>37.614</td></tr><tr><td>23º</td><td>Toyota Hilux</td><td>37.082</td></tr><tr><td>24º</td><td>Toyota Yaris Cross</td><td>36.613</td></tr><tr><td>25º</td><td>Jeep Renegade</td><td>33.423</td></tr>
+                    <tr><td>26º</td><td>BYD Song Pro</td><td>33.011</td></tr><tr><td>27º</td><td>Toyota Corolla Cross</td><td>31.692</td></tr><tr><td>28º</td><td>Geely EX2</td><td>30.677</td></tr><tr><td>29º</td><td>Ford Ranger</td><td>29.781</td></tr><tr><td>30º</td><td>Honda WR-V</td><td>29.420</td></tr>
+                    <tr><td>31º</td><td>Nissan Kait</td><td>27.922</td></tr><tr><td>32º</td><td>Caoa Chery Tiggo 5X</td><td>27.645</td></tr><tr><td>33º</td><td>Volkswagen Virtus</td><td>26.976</td></tr><tr><td>34º</td><td>Nissan Kicks</td><td>26.845</td></tr><tr><td>35º</td><td>Chevrolet S10</td><td>25.823</td></tr>
+                    <tr><td>36º</td><td>Hyundai HB20S</td><td>25.673</td></tr><tr><td>37º</td><td>Caoa Chery Tiggo 7</td><td>25.617</td></tr><tr><td>38º</td><td>BYD Song Plus</td><td>23.092</td></tr><tr><td>39º</td><td>Omoda 5</td><td>21.411</td></tr><tr><td>40º</td><td>Fiat Cronos</td><td>21.058</td></tr>
+                    <tr><td>41º</td><td>RAM Rampage</td><td>20.440</td></tr><tr><td>42º</td><td>Fiat Fiorino</td><td>20.150</td></tr><tr><td>43º</td><td>Chevrolet Spin</td><td>17.879</td></tr><tr><td>44º</td><td>Chevrolet Sonic</td><td>16.737</td></tr><tr><td>45º</td><td>Omoda Jaecoo 7</td><td>16.583</td></tr>
+                    <tr><td>46º</td><td>Toyota Corolla</td><td>16.434</td></tr><tr><td>47º</td><td>n/d</td><td>n/d</td></tr><tr><td>48º</td><td>n/d</td><td>n/d</td></tr><tr><td>49º</td><td>BYD King</td><td>15.100</td></tr><tr><td>50º</td><td>Chevrolet Montana</td><td>14.357</td></tr>
+                </tbody>
+            </table>
+            <p><small>n/d: na fonte consultada, as posições 46 a 48 repetem o Toyota Corolla com o mesmo número; os modelos reais do 47º e 48º lugar não foram divulgados.</small></p>
+        </section>
+    </main>
+
+    <footer><p>Fonte: <a href="https://carrolens.com.br/rankings/2026" target="_blank">ranking Fenabrave — acumulado de 2026</a>.</p><p><a routerLink="/">Voltar ao início</a></p></footer>

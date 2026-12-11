@@ -1,0 +1,56 @@
+    <header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">AutoTotal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">INICIO</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            RANKINGS
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/combustao">Combustão</a></li>
+            <li><a class="dropdown-item" routerLink="/hibridos">Híbridos</a></li>
+            <li><a class="dropdown-item" routerLink="/eletricos">Elétricos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/ranking-geral">Ranking Geral</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/links" routerLinkActive="active" ariaCurrentWhenActive="page">Links</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        <h1>Links</h1>
+        <p>Fontes dos dados de vendas usados no projeto (janeiro a outubro de 2026).</p>
+    </header>
+
+    <main>
+        <section>
+            <p id="contador" class="contador-links"></p>
+
+            <!-- A lista é montada pelo código do componente (links.ts) a partir de um array -->
+            <ul id="lista-referencias" class="lista-links"></ul>
+
+            <noscript>
+                <p>Ative o JavaScript para ver a lista de fontes.</p>
+            </noscript>
+        </section>
+    </main>
+
+    <footer>
+        <p>Links consultados em novembro de 2026.</p>
+        <p><a routerLink="/">Voltar ao início</a></p>
+    </footer>
